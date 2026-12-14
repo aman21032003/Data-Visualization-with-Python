@@ -1,6 +1,6 @@
 # 📊 Data Visualization with Python
 
-A comprehensive collection of Python data visualization concepts, practical examples, and hands-on exercises using **Matplotlib** and **Seaborn**. This repository covers fundamental to advanced visualization techniques to explore, analyze, and present data effectively.
+A Python-based repository focused on data visualization, exploratory data analysis, and practical projects using **Matplotlib** and **Seaborn**. Includes hands-on examples and two projects demonstrating data exploration, visualization techniques, and analytical insights.
 
 ---
 
@@ -9,8 +9,9 @@ A comprehensive collection of Python data visualization concepts, practical exam
 - **Python** – Programming language
 - **Matplotlib** – Data visualization and plotting
 - **Seaborn** – Statistical data visualization
-- **NumPy** – Numerical computing
 - **Pandas** – Data manipulation and analysis
+- **NumPy** – Numerical computing
+- **Jupyter Notebook** – Interactive coding environment
 
 ---
 
@@ -25,7 +26,7 @@ A comprehensive collection of Python data visualization concepts, practical exam
 - Pie Charts
 - Subplots
 - Plot Customization
-- Labels, Titles, Legends
+- Labels, Titles, and Legends
 - Figure Size and Styling
 
 ### 2. Seaborn
@@ -44,49 +45,55 @@ A comprehensive collection of Python data visualization concepts, practical exam
 
 ---
 
+## 📂 Projects
+
+This repository includes two practical data visualization projects.
+
+### Project 1: Data Analysis and Visualization
+- Exploratory Data Analysis (EDA)
+- Data distribution analysis
+- Statistical visualization
+- Identifying patterns and trends
+- Generating analytical insights
+
+### Project 2: Data Analysis and Visualization
+- Data exploration and preprocessing
+- Visual representation of datasets
+- Comparative analysis
+- Identifying relationships between variables
+- Extracting meaningful insights
+
+---
+
 ## 📁 Repository Structure
 
 ```text
 Data-Visualization-with-Python/
 │
 ├── Matplotlib/
-│   ├── Line_Plot.ipynb
-│   ├── Bar_Chart.ipynb
-│   ├── Scatter_Plot.ipynb
-│   └── ...
 │
 ├── Seaborn/
-│   ├── Distribution_Plot.ipynb
-│   ├── Box_Plot.ipynb
-│   ├── Heatmap.ipynb
-│   └── ...
+│
+├── Project_1/
+│
+├── Project_2/
 │
 └── README.md
 ```
 
 ---
 
-## 🎯 Objectives
-
-- Understand Python data visualization libraries.
-- Learn to create different types of charts and graphs.
-- Explore datasets through visual analysis.
-- Understand statistical relationships and distributions.
-- Develop practical data visualization skills for Data Analytics.
-
----
-
 ## 🛠️ Installation
 
-Install the required libraries using pip:
+Install the required Python libraries:
 
 ```bash
-pip install numpy pandas matplotlib seaborn
+pip install numpy pandas matplotlib seaborn jupyter
 ```
 
 ---
 
-## 💻 How to Use
+## 💻 Getting Started
 
 1. Clone this repository:
 
@@ -100,7 +107,24 @@ git clone https://github.com/aman21032003/Data-Visualization-with-Python.git
 cd Data-Visualization-with-Python
 ```
 
-3. Open the notebooks using Jupyter Notebook or VS Code.
+3. Launch Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+4. Open the notebooks and explore the examples and projects.
+
+---
+
+## 🎯 Learning Objectives
+
+- Understand Python data visualization libraries.
+- Create informative charts and graphs.
+- Perform exploratory data analysis.
+- Analyze statistical relationships and distributions.
+- Identify patterns and trends in datasets.
+- Develop practical Data Analytics skills.
 
 ---
 
